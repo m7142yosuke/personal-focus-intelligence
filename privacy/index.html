@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — Personal Focus Intelligence</title>
+<meta name="description" content="Privacy Policy for Personal Focus Intelligence, a private macOS application.">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+<h1>Privacy Policy</h1>
+<p class="updated">Personal Focus Intelligence · Last updated: 2026-08-14</p>
+
+<h2>1. Scope</h2>
+<p>
+  Personal Focus Intelligence ("the Application") is a macOS application currently used
+  for personal use only, by its developer, on their own data. The Application is not
+  offered to other users and has no user accounts. This policy describes how the
+  Application handles data.
+</p>
+
+<h2>2. Data the Application accesses</h2>
+<p>
+  The Application accesses data from the Oura API only after the account owner has
+  explicitly granted authorization through Oura's OAuth flow, and only within the scopes
+  approved during that flow. Depending on the granted scopes, this may include:
+</p>
+<ul>
+  <li>Sleep data</li>
+  <li>Readiness data</li>
+  <li>Activity data</li>
+  <li>Heart rate data</li>
+  <li>Heart rate variability (HRV) related data</li>
+  <li>Workout data</li>
+  <li>Blood oxygen (SpO2) data</li>
+  <li>Stress data</li>
+</ul>
+<p>
+  The Application also records activity information from the local Mac, such as
+  application usage and work session history, in order to relate focus periods to the
+  health data above.
+</p>
+
+<h2>3. Data the Application does not collect</h2>
+<ul>
+  <li>Passwords</li>
+  <li>API keys or credentials belonging to third parties</li>
+  <li>Keyboard input contents (keystrokes) or clipboard contents</li>
+  <li>Screen contents or document contents</li>
+</ul>
+
+<h2>4. Credentials and tokens</h2>
+<p>
+  Oura client credentials, OAuth access tokens, and refresh tokens are stored securely on
+  the local Mac using operating system provided secure storage (macOS Keychain) or
+  equivalent protected local storage. They are never published, shared, committed to
+  source control, or transmitted to any destination other than Oura's own API endpoints
+  for the purpose of authentication and data retrieval.
+</p>
+
+<h2>5. Storage and processing</h2>
+<p>
+  Data retrieved from the Oura API and data collected from the local Mac are stored and
+  processed primarily on the local Mac. There is no shared backend server that aggregates
+  data from multiple people.
+</p>
+
+<h2>6. Use of external language model (LLM) services</h2>
+<p>
+  The Application may optionally send information to an external large language model API
+  in order to generate summaries or personal coaching suggestions. Where this happens, the
+  design principle is to send the minimum necessary information, preferring aggregated,
+  derived, or anonymized values (for example, daily averages, scores, or trend
+  descriptions) rather than raw records, and excluding directly identifying information.
+  Credentials, tokens, and the categories listed in section 3 are never sent.
+</p>
+
+<h2>7. No sale, advertising, or sharing</h2>
+<ul>
+  <li>Oura data is never sold.</li>
+  <li>Oura data is never used for advertising or marketing purposes.</li>
+  <li>Oura data is never shared with or sold to third parties.</li>
+  <li>
+    Data is not used for any purpose other than the account owner's own personal
+    analysis.
+  </li>
+</ul>
+
+<h2>8. Revoking access</h2>
+<p>
+  Authorization granted to the Application can be revoked at any time from the Oura
+  account settings on Oura's own website or app. Once revoked, the Application can no
+  longer retrieve new data through the Oura API.
+</p>
+
+<h2>9. Deleting data</h2>
+<p>
+  All data held by the Application is stored locally on the Mac. It can be deleted at any
+  time by deleting the Application's local data files and its stored credentials from the
+  macOS Keychain. Deleting the Application removes the ability to collect further data.
+</p>
+
+<h2>10. Relationship to Oura</h2>
+<p>
+  The Application is an independent project and is not provided, endorsed, certified, or
+  supported by Oura Health Oy or its affiliates. "Oura" is used only to describe the data
+  source. No ownership of or rights to Oura trademarks or data are claimed.
+</p>
+
+<h2>11. Changes to this policy</h2>
+<p>
+  This policy may be updated if the Application's behavior changes. The date at the top of
+  this page indicates the most recent update.
+</p>
+
+<h2>12. Contact</h2>
+<p>
+  Questions about this policy can be raised through the public repository for this site:
+  <a href="https://github.com/m7142yosuke/personal-focus-intelligence/issues">github.com/m7142yosuke/personal-focus-intelligence/issues</a>.
+</p>
+
+<nav>
+  <a href="../">Home</a>
+  <a href="../terms/">Terms of Service</a>
+</nav>
+
+</body>
+</html>
